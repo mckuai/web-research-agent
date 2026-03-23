@@ -1,0 +1,14 @@
+[project]
+name = "web-research-agent"
+version = "0.1.0"
+description = "Web research agent using the ReAct pattern, built from scratch"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "colorama>=0.4.6",
+    "ipykernel>=7.2.0",
+    "jupyter>=1.1.1",
+    "openai>=2.29.0",
+    "python-dotenv>=1.2.2",
+    "tavily-python>=0.7.23",
+]
